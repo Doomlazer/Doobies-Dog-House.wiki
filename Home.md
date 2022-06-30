@@ -1,4 +1,4 @@
-How to play:
+# How to play:
 
 There are currently three locations in the game: The Dog House, Doob's Home and Ashmore's Fine Foods. 
 
