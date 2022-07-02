@@ -4,7 +4,9 @@ There are currently three locations in the game: The Dog House, Doob's Home and 
 
 Ingredients need to be purchased at Ashmore's. Each shelf corresponds to ingredients for one of the five menu items. If you don't have the ingredients, you will not be able to make the menu item when a customer orders it. The ingredient's price fluctuates randomly, so stock up when prices are low and hope they go up. Currently, the ingredients never expire. Maybe they will in a future update.
 
-The only thing that can be done at Doobie's home is to sleep or rest on the couch next to your wife. Currently, the resting stat doesn't affect anything in the game other than showing a message about exhaustion. It can be ignored if desired. 
+Resting is done at Doobie's home in either the bed or on the right hand side of the couch. Resting impacts movement speed only. Check the computer to view the Yelp® rating for the Dog House. Higher ratings will increase the customer spawn rate, lower ratings, especially below two stars, will decrease customer spawn rate. The rating is increased by happy customers (who also tip) and decreased by kicking out customers and customers turned away because the store is closed.
+
+Your wife Tash always sits on the left hand side of the couch. If you stand in the same spot as her she will say, "roll tide" and begin following Doobie everywhere he goes. To stop Tash from following Doob, rest briefly on the left hand side of the couch and she will return to her usual spot. The Dog House yelp rating gets a boost if Tash is following while receiving a tip.
 
 The Dog House is where you'll spend most of your time. It needs to be "open" to serve customers. The open/closed state is toggled by pressing "z" at the sign just inside the front door. The "doobies dog house" sign on the building will turn on indicating the shack is open.
 
