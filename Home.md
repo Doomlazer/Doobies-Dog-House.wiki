@@ -2,7 +2,7 @@
 
 There are currently three locations in the game: The Dog House, Doob's Home and Ashmore's Fine Foods. 
 
-Ingredients need to be purchased at Ashmore's. Each shelf corresponds to ingredients for one of the five menu items. If you don't have the ingredients, you will not be able to make the menu item when a customer orders it. The ingredient's price fluctuates randomly, so stock up when prices are low and hope they go up. Currently, the ingredients never expire. Maybe they will in a future update.
+Ingredients need to be purchased at Ashmore's. Each shelf corresponds to ingredients for one of the five menu items. If you don't have the ingredients, you will not be able to make the menu item when a customer orders it. The ingredient's price fluctuates randomly, so stock up when prices are low and hope they go up. Currently, the ingredients never expire. 
 
 Resting is done at Doobie's home in either the bed or on the right hand side of the couch. Resting impacts movement speed and stove cleaning speed. Check the computer to view the Yelp® rating for the Dog House. Higher ratings will increase the customer spawn rate, lower ratings, especially below two stars, will decrease customer spawn rate. The rating is increased by happy customers (who also tip) and decreased by kicking out customers and customers turned away because the store is closed.
 
