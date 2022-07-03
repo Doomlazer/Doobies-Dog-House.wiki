@@ -4,7 +4,7 @@ There are currently three locations in the game: The Dog House, Doob's Home and 
 
 ### Ashmore's
 
-Ingredients need to be purchased at Ashmore's. Each shelf corresponds to ingredients for one of the five menu items. If you don't have the ingredients, you will not be able to make the menu item when a customer orders it. The ingredient's price fluctuates randomly, so stock up when prices are low and hope they go up. Currently, the ingredients never expire. 
+Ingredients need to be purchased at Ashmore's. Each shelf corresponds to ingredients for one of the five menu items. If you don't have the ingredients, you will not be able to make the menu item when a customer orders it. The ingredient's price fluctuates randomly, so stock up when prices are low and hope they go up. Currently, the ingredients never expire and everything you buy is magically delivered into your fridge at the Dog House. 
 
 ### Home
 
